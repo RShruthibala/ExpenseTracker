@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Expense Tracker</title>
+
+    <link rel="stylesheet" href="tracker.css">
+</head>
+
+<body>
+
+    <h1>Expense Tracker</h1>
+
+    <table>
+        <tr>
+
+            <td class="top-box">
+                <input type="text"
+                id="balance"
+                value="Balance Rs 0.00"
+                readonly>
+            </td>
+
+            <td class="top-box">
+                <input type="text"
+                id="income"
+                value="Total Income Rs 0.00"
+                readonly>
+            </td>
+
+            <td class="top-box">
+                <input type="text"
+                id="expense"
+                value="Total Expenses Rs 0.00"
+                readonly>
+            </td>
+
+        </tr>
+    </table>
+
+
+    <form class="form-box" id="form">
+
+        <h3>Add Transaction</h3>
+
+        <label>Description</label><br>
+
+        <input type="text"
+        id="text"
+        placeholder="e.g. lunch at canteen">
+
+        <br><br>
+
+        <label>Amount (Rs)</label><br>
+
+        <input type="text"
+        id="amount"
+        placeholder="0.00">
+
+        <br><br>
+
+        <label>Category</label><br>
+
+        <select id="category">
+
+            <option>Food</option>
+            <option>Entertainment</option>
+            <option>Shopping</option>
+            <option>Salary</option>
+            <option>Other</option>
+
+        </select>
+
+        <br><br>
+
+        <label>Type</label><br><br>
+
+        <button type="button"
+        class="income-btn"
+        id="incBtn">
+        Income
+        </button>
+
+        <button type="button"
+        class="expense-btn"
+        id="expBtn">
+        Expense
+        </button>
+
+        <br><br>
+
+        <button type="submit"
+        class="add-btn">
+        Add Transaction
+        </button>
+
+    </form>
+
+
+    <div class="transaction-box">
+
+        <h3>Transactions</h3>
+
+        <input type="text"
+        placeholder="Search transactions..."
+        class="search-box">
+
+        <br><br>
+
+        <select>
+
+            <option>All</option>
+            <option>Food</option>
+            <option>Entertainment</option>
+            <option>Shopping</option>
+            <option>Salary</option>
+
+        </select>
+
+        <ul id="list"></ul>
+
+        <p class="empty" id="empty-msg">
+            No transaction yet. Add one above!
+        </p>
+
+    </div>
+
+    <script src="tracker.js"></script>
+
+</body>
+</html>
